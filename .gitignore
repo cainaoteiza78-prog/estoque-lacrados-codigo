@@ -1,0 +1,23 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+!.env.example
+
+.vercel
+.env*
+supabase/.temp/
+
+.env*
+
+# skills instaladas pela CLI da Vercel (Neon)
+.agents/
+skills-lock.json
+.claude/skills/
+tests/artifacts/
+tests/__pycache__/
+!.env.example
+
+# gerado pelo tsc
+*.tsbuildinfo

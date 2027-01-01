@@ -1,0 +1,7 @@
+# Revisão privada do esquema e dependências
+
+As três migrações foram verificadas estaticamente em duas revisões, sem execução. A primeira contém esquema e gatilhos; a segunda inclui um registro técnico de controle e uma função de exclusão com operações derivadas em tempo de execução, com SECURITY DEFINER e REVOKE; a terceira remove um campo JSON obsoleto somente quando presente. Não há registros de clientes nesta fonte revisada. Migrações podem alterar ou excluir dados: não as execute em ambiente real sem validação e autorização. Não houve teste de banco ou certificação de autorização/RLS; não há políticas RLS declaradas nestes três arquivos.
+
+O inventário de dependências contém 43 pacotes de execução com integridade exata, 42 com textos de licença recuperados e uma licença MIT declarada sem texto autêntico (is-node-process 1.2.0). A versão oficial correspondente também não contém o texto. A redistribuição de artefatos runtime contendo tal dependência permanece bloqueada até resolver essa pendência. Uma entrega somente de fonte e lockfile não inclui node_modules, pacote ou bundle de terceiro; exige as demais revisões de publicação. O aviso de navegador é referência do bundle demonstrativo anterior, não prova do novo build. Nenhuma licença do projeto próprio foi presumida.
+
+A interface tem configuração Vite isolada sem backend remoto; o serviço original continua dependente de ambiente autorizado e migrações validadas. O próximo build, se aprovado, é apenas frontend offline; nenhum ambiente de produção ou serviço externo será utilizado.
